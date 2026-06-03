@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYAMANY - كافيتريا</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tahoma', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #c9a227, #f4d03f);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(201, 162, 39, 0.4);
+        }
+
+        header h1 {
+            font-size: 3em;
+            color: #1a1a2e;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .contact-info {
+            background: #1a1a2e;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+
+        .contact-info a {
+            color: #f4d03f;
+            font-size: 1.5em;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #f4d03f;
+            border-bottom: 3px solid #c9a227;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Drinks Menu */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .menu-item {
+            background: linear-gradient(145deg, #1f2937, #111827);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid #374151;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            border-color: #c9a227;
+            box-shadow: 0 10px 30px rgba(201, 162, 39, 0.3);
+        }
+
+        .menu-item h3 {
+            color: #f4d03f;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .menu-item .price {
+            color: #10b981;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .menu-item .icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        /* Food Menu */
+        .food-section {
+            background: linear-gradient(145deg, #1f2937, #111827);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f0f23;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .order-btn {
+            background: linear-gradient(90deg, #c9a227, #f4d03f);
+            color: #1a1a2e;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .order-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 20px rgba(201, 162, 39, 0.5);
+        }
+
+        /* Status Bar */
+        .status {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>☕ ELYAMANY ☕</h1>
+        <p>كافيتريا ومطعم المشويات</p>
+        <span class="status">🟢 مفتوح الآن</span>
+    </header>
+
+    <div class="contact-info">
+        <p>📞 اطلب الآن:</p>
+        <a href="tel:01050925066">01050925066</a>
+    </div>
+
+    <section class="menu-section">
+        <h2 class="section-title">☕ المشروبات ☕</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="icon">☕</div>
+                <h3>قهوة عربي</h3>
+                <p>قهوة عربية تقليدية</p>
+                <div class="price">15 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🍵</div>
+                <h3>شاي</h3>
+                <p>شاي أخضر وأحمر</p>
+                <div class="price">10 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🧋</div>
+                <h3>كافيمكس</h3>
+                <p>قهوة بالحليب</p>
+                <div class="price">25 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🥤</div>
+                <h3>كبتشينو</h3>
+                <p> cappuccino </p>
+                <div class="price">30 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">☕</div>
+                <h3>نسون</h3>
+                <p>نسو كريك</p>
+                <div class="price">35 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🧃</div>
+                <h3>نسكافيه</h3>
+                <p>نسكويسريزر</p>
+                <div class="price">40 جم</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">🍽️ الأكل 🍽️</h2>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="icon">🐟</div>
+                <h3>سمك مشوي</h3>
+                <p>سمك طازج مشوي</p>
+                <div class="price">120 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🥩</div>
+                <h3>مشويات</h3>
+                <p>كفتة - شيشTawoK - كباب</p>
+                <div class="price">100 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🍗</div>
+                <h3>فراخ مشوية</h3>
+                <p>فرخة مشوية كاملة</p>
+                <div class="price">80 جم</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="icon">🦐</div>
+                <h3>جمبري</h3>
+                <p>جمبري مشوي</p>
+                <div class="price">150 جم</div>
+            </div>
+        </div>
+    </section>
+
+    <div style="text-align: center; margin: 40px;">
+        <button class="order-btn" onclick="makeOrder()">
+            📱 اطلب الآن
+        </button>
+    </div>
+
+    <footer>
+        <p>🏠_LOCATION: ELYAMANY</p>
+        <p>📞 01050925066</p>
+        <p>⏰工作时间 : 8:00 ص - 12:00 م</p>
+        <p>Thank you for visiting!</p>
+    </footer>
+
+    <script>
+        function makeOrder() {
+            alert("شكراً لاختيارك ELYAMANY! \n\nسيتم توصيل طلبك خلال 30 دقيقة.\n\nللتواصل: 01050925066");
+        }
+    </script>
+</body>
+</html>
